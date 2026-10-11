@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraud Detection Result</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Financial Fraud Detection Result</h1>
+
+    <h2>{{ prediction }}</h2>
+
+    <p>Estimated Fraud Risk Score</p>
+
+    <h1>{{ risk_score }}%</h1>
+
+    {% if risk_score >= 50 %}
+        <p style="color: red;">
+            Warning: This transaction may be fraudulent.
+        </p>
+    {% else %}
+        <p style="color: green;">
+            This transaction has a lower predicted fraud risk.
+        </p>
+    {% endif %}
+
+    <p>
+        This is an academic model prediction,
+        not a guarantee that a transaction is safe or fraudulent.
+    </p>
+
+    <p><a href="/transaction">Check Another Transaction</a></p>
+    <p><a href="/dashboard">Back to Dashboard</a></p>
+</div>
+
+</body>
+</html>

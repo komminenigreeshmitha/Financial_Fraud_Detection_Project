@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message & Link Fraud Detection</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Message & Link Fraud Detection</h1>
+
+    <p>Enter a suspicious message and URL to check fraud risk.</p>
+
+    <form action="/predict-message-link" method="POST">
+
+        <label>Message Text</label>
+        <textarea name="message" rows="5"
+                  placeholder="Enter suspicious SMS or message..."
+                  required></textarea>
+
+        <label>Website URL / Link</label>
+        <input type="text" name="url"
+               placeholder="https://example.com"
+               required>
+
+        <button type="submit">Check Message & Link</button>
+
+    </form>
+
+    <p><a href="/dashboard">Back to Dashboard</a></p>
+
+</div>
+
+</body>
+</html>

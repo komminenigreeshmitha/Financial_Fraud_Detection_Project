@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction History</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Fraud Detection History</h1>
+
+    <p>Previous fraud detection results</p>
+
+    <div style="overflow-x: auto;">
+
+        <table border="1" cellpadding="12"
+               cellspacing="0" width="100%">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Module</th>
+                    <th>Prediction</th>
+                    <th>Risk Score</th>
+                    <th>Date & Time</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for record in records %}
+                <tr>
+                    <td>{{ record.id }}</td>
+                    <td>{{ record.module }}</td>
+                    <td>{{ record.prediction }}</td>
+                    <td>{{ record.risk_score }}%</td>
+                    <td>{{ record.created_at }}</td>
+                </tr>
+
+                {% else %}
+                <tr>
+                    <td colspan="5" align="center">
+                        No prediction history available.
+                    </td>
+                </tr>
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p>
+        <a href="/dashboard">Back to Dashboard</a>
+    </p>
+
+</div>
+
+</body>
+</html>

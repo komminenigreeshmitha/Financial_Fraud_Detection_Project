@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Fraud Detection</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="container">
+
+    <h1>Transaction Fraud Detection</h1>
+    <p>Enter transaction details to check fraud risk.</p>
+
+    <form action="/predict-transaction" method="POST">
+
+        {% set fields = [
+            ('Transaction_Amount', 'Transaction Amount', 'number'),
+            ('Transaction_Hour', 'Transaction Hour (0-23)', 'number'),
+            ('Customer_Age', 'Customer Age', 'number'),
+            ('Account_Age_Days', 'Account Age (Days)', 'number'),
+            ('Previous_Transactions', 'Previous Transactions', 'number'),
+            ('Previous_Fraud_Count', 'Previous Fraud Count', 'number'),
+            ('Distance_From_Usual_Location', 'Distance From Usual Location (km)', 'number'),
+            ('Failed_Transactions', 'Failed Transactions', 'number'),
+            ('Transaction_Frequency', 'Transaction Frequency', 'number'),
+            ('Transaction_Year', 'Transaction Year', 'number'),
+            ('Transaction_Month', 'Transaction Month', 'number'),
+            ('Transaction_Day', 'Transaction Day', 'number')
+        ] %}
+
+        {% for name, label, type in fields %}
+            <label>{{ label }}</label>
+            <input type="{{ type }}" name="{{ name }}"
+                   step="any" required>
+        {% endfor %}
+
+        {% for name, label in [
+            ('Payment_Method', 'Payment Method'),
+            ('Transaction_Type', 'Transaction Type'),
+            ('Customer_Gender', 'Customer Gender'),
+            ('City', 'City'),
+            ('Device_Type', 'Device Type')
+        ] %}
+            <label>{{ label }}</label>
+            <select name="{{ name }}" required>
+                <option value="">Select {{ label }}</option>
+                {% for option in categories[name] %}
+                    <option value="{{ option }}">{{ option }}</option>
+                {% endfor %}
+            </select>
+        {% endfor %}
+
+        {% for name, label in [
+            ('Is_New_Device', 'Is New Device?'),
+            ('Is_New_Location', 'Is New Location?'),
+            ('Unusual_Time', 'Unusual Transaction Time?')
+        ] %}
+            <label>{{ label }}</label>
+            <select name="{{ name }}" required>
+                <option value="">Select</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+        {% endfor %}
+
+        <button type="submit">Check Fraud Risk</button>
+    </form>
+
+    <p><a href="/dashboard">Back to Dashboard</a></p>
+
+</div>
+</body>
+</html>

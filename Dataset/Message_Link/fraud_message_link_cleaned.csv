@@ -1,0 +1,1001 @@
+Message_ID,Message_Text,URL,Fraud_Label,Category
+MSG00522,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00738,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00741,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00661,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00412,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00679,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00627,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00514,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00860,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00137,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00812,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00077,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00637,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00974,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00939,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00900,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00281,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00884,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00762,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00320,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00550,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00175,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00372,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00528,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00211,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00236,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00102,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00987,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00903,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00948,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00347,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00140,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00622,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00500,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00371,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00199,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00688,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00585,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00902,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00060,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00329,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00097,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00313,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00975,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00300,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00278,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00925,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00602,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00440,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00838,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00571,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00880,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00262,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00579,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00024,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00031,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00618,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00011,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00222,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00821,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00297,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00055,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00543,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00210,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00605,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00693,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00663,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00867,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00071,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00544,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00108,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00494,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00591,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00742,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00293,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00290,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00653,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00040,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00590,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00308,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00680,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00067,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00276,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00068,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00319,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00549,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00999,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00715,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00754,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00328,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00383,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00452,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00523,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00219,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00788,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00437,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00765,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00089,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00064,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00827,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00717,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00352,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00937,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00257,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00636,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00645,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00555,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00960,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00169,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00918,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00529,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00824,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00986,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00817,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00087,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00433,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00185,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00979,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00535,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00295,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00893,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00426,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00714,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00261,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00238,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00560,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00584,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00446,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00868,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00801,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00600,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00850,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00266,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00996,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00530,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00056,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00121,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00216,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00026,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00073,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00045,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00248,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00722,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00282,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00894,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00915,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00811,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00245,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00823,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00322,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00644,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00159,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00978,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00430,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00942,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00463,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00310,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00698,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00061,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00885,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00596,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00768,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00650,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00651,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00866,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00669,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00299,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00690,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00315,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00311,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00362,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00480,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00111,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00990,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00487,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00364,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00255,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00260,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00803,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00678,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00495,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00671,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00378,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00527,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00846,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00138,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00356,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00366,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00943,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00750,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00949,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00830,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00657,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00200,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00214,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00409,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00333,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00209,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00614,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00079,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00030,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00536,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00696,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00558,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00837,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00597,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00166,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00919,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00496,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00825,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00066,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00142,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00926,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00828,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00656,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00332,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00665,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00250,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00908,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00709,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00306,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00735,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00976,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00050,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00897,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00003,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00545,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00351,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00905,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00537,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00345,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00995,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00482,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00576,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00034,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00032,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00232,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00964,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00193,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00334,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00004,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00205,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00515,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00800,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00307,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00110,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00431,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00078,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00085,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00287,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00083,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00992,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00790,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00895,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00399,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00324,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00520,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00917,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00923,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00006,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00732,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00466,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00098,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00267,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00358,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00869,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00799,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00381,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00632,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00382,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00491,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00119,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00901,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00251,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00524,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00010,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00197,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00604,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00082,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00784,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00588,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00798,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00240,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00291,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00212,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00718,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00360,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00450,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00228,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00951,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00947,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00797,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00502,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00465,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00363,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00469,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00936,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00429,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00008,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00156,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00542,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00441,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00483,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00423,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00779,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00950,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00335,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00577,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00935,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00568,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00595,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00531,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00582,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00708,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00449,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00454,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00229,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00353,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00729,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00213,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00080,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00149,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00303,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00629,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00778,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00507,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00343,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00486,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00712,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00134,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00704,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00312,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00723,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00630,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00001,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00317,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00707,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00548,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00873,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00533,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00478,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00405,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00173,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00126,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00395,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00421,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00553,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00904,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00091,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00940,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00182,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00275,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00896,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00070,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00292,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00132,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00301,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00425,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00327,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00145,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00424,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00581,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00136,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00451,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00165,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00029,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00774,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00194,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00389,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00853,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00170,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00706,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00141,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00174,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00007,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00746,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00479,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00074,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00911,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00814,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00239,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00146,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00793,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00235,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00221,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00924,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00501,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00133,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00991,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00775,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00186,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00042,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00697,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00109,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00589,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00057,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00406,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00443,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00758,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00998,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00025,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00468,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00540,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00532,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00619,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00695,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00927,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00339,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00052,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00508,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00517,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00921,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00782,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00265,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00818,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00711,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00683,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00833,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00519,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00448,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00019,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00716,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00484,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00569,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00434,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00368,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00084,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00062,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00639,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00273,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00286,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00361,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00355,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00457,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00279,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00013,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00183,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00369,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00882,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00616,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00224,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00573,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00971,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00654,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00546,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00583,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00634,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00177,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00666,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00674,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00586,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00874,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00394,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00164,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00249,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00635,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00886,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00670,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00376,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00413,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00075,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00114,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00599,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00962,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00391,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00105,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00115,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00418,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00526,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00458,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00410,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00093,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00931,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00090,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00337,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00989,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00922,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00934,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00606,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00594,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00612,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00095,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00012,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00397,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00534,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00044,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00043,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00330,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00168,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00498,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00877,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00598,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00757,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00101,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00427,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00179,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00445,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00417,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00871,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00883,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00681,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00178,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00396,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00912,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00794,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00961,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00685,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00384,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00957,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00752,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00258,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00539,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00336,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00016,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00325,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00759,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00223,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00180,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00984,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00023,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00357,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00667,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00862,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00341,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00432,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00552,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00834,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00204,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00631,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00094,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00559,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00069,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00623,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00285,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00845,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00435,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00154,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00076,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00731,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00447,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00189,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00272,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00237,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00488,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00118,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00944,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00513,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00826,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00592,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00127,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00117,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00474,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00694,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00058,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00864,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00913,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00370,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00269,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00047,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00350,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00196,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG01000,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00835,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00737,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00264,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00444,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00676,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00305,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00342,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00967,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00150,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00125,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00787,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00051,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00354,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00928,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00143,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00471,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00400,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00626,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00321,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00020,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00810,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00791,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00809,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00408,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00538,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00621,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00039,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00176,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00246,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00829,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00668,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00755,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00859,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00155,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00288,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00603,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00570,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00744,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00018,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00128,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00323,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00256,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00658,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00965,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00191,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00116,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00617,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00607,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00181,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00302,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00760,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00713,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00724,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00686,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00980,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00518,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00985,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00046,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00910,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00158,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00852,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00172,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00017,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00512,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00049,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00972,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00941,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00516,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00953,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00481,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00284,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00719,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00878,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00226,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00027,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00955,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00438,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00952,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00365,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00230,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00038,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00966,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00375,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00470,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00968,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00851,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00705,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00842,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00195,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00855,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00865,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00504,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00970,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00831,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00580,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00969,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00163,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00909,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00153,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00802,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00994,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00756,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00112,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00227,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00689,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00104,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00422,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00420,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00751,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00587,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00781,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00673,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00120,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00054,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00152,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00404,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00946,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00208,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00659,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00844,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00763,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00009,Your delivery will arrive today.,https://www.example.com/billing,0,Genuine
+MSG00808,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00037,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00453,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00652,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00254,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00304,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00747,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00572,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00624,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00733,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00892,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00263,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00611,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00298,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00415,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00151,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00789,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00641,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00890,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00551,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00887,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00489,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00148,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00147,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00721,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00932,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00740,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00660,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00349,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00464,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00326,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00187,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00124,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00854,Urgent! Your card will be blocked unless you verify now.,http://claim-prize.example,1,Fraud
+MSG00609,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00144,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00959,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00198,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00610,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00280,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00294,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00401,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00123,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00184,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00203,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00439,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00247,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00416,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00933,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00766,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00907,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00836,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00888,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00130,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00638,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00403,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00785,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00771,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00736,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00914,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00220,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00642,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00916,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00753,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00807,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00920,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00625,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00875,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00761,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00387,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00973,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00510,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00268,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00820,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00442,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00497,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00113,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00692,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00233,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00870,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00608,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00672,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00374,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00982,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00843,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00234,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00786,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00677,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00318,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00649,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00411,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00899,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00710,Your bank account will be blocked today. Verify immediately.,http://free-reward-login.example,1,Fraud
+MSG00359,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00259,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00745,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00628,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00633,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00283,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00377,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00385,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00225,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00954,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00815,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00473,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00348,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00506,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00640,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00988,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00929,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00906,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00620,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00856,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00804,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00646,Claim your reward by entering your PIN and password.,http://claim-prize.example,1,Fraud
+MSG00847,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00557,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00958,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00578,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00796,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00086,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00243,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00699,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00160,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00525,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00036,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00541,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00171,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00655,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00891,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00858,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00848,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00945,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00734,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00096,Your account has a problem. Transfer money to secure it.,http://claim-prize.example,1,Fraud
+MSG00564,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00241,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00743,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00575,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00691,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00461,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00554,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00889,Your payment was completed successfully.,https://www.example.com/order,0,Genuine
+MSG00207,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00393,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00795,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00398,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00767,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00849,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00218,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00005,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00769,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00643,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00930,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00613,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00739,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00547,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00726,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00684,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00099,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00805,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00728,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00574,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00407,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00503,Your account update is available through the official website.,https://www.example.com/billing,0,Genuine
+MSG00048,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00033,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00780,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00840,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00201,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00135,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00028,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00881,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00231,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00490,Your KYC has expired. Submit your banking details now.,http://free-reward-login.example,1,Fraud
+MSG00773,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00379,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00289,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00419,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00675,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00392,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00593,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00499,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00139,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00063,Your order has been shipped. Track it using the official app.,https://www.example.com/order,0,Genuine
+MSG00472,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00648,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00129,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00977,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00521,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00839,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00963,Your monthly subscription renewal is confirmed.,https://www.example.com/order,0,Genuine
+MSG00065,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00813,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00015,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00157,Your appointment is confirmed for tomorrow.,https://www.example.com/billing,0,Genuine
+MSG00041,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00493,Your order has been shipped. Track it using the official app.,https://www.example.com/account,0,Genuine
+MSG00380,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00188,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00764,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00217,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00792,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00053,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00879,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00338,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00749,Your bank statement is available in your official banking app.,https://www.example.com/order,0,Genuine
+MSG00720,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00725,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00296,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00702,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00252,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00727,Your appointment is confirmed for tomorrow.,https://www.example.com/account,0,Genuine
+MSG00462,Your KYC has expired. Submit your banking details now.,http://verify-bank-account.example,1,Fraud
+MSG00456,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00997,Your account update is available through the official website.,https://www.example.com/appointment,0,Genuine
+MSG00816,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00863,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00270,Your bank account will be blocked today. Verify immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00202,Urgent! Your card will be blocked unless you verify now.,http://verify-bank-account.example,1,Fraud
+MSG00162,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00556,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00730,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00402,Your account is suspended. Enter your OTP immediately.,http://urgent-kyc-check.example,1,Fraud
+MSG00703,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00477,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00822,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00772,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00106,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00566,Claim your reward by entering your PIN and password.,http://free-reward-login.example,1,Fraud
+MSG00390,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00002,Your account is suspended. Enter your OTP immediately.,http://claim-prize.example,1,Fraud
+MSG00938,Congratulations you won a prize. Pay a fee to claim it.,http://urgent-kyc-check.example,1,Fraud
+MSG00983,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00562,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00081,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00206,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00035,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00776,You won a lottery. Click the link to receive your money.,http://claim-prize.example,1,Fraud
+MSG00509,Your bank statement is available in your official banking app.,https://www.example.com/billing,0,Genuine
+MSG00428,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00455,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00367,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00092,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00340,Congratulations you won a prize. Pay a fee to claim it.,http://claim-prize.example,1,Fraud
+MSG00898,Congratulations you won a prize. Pay a fee to claim it.,http://free-reward-login.example,1,Fraud
+MSG00565,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00346,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00777,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00242,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00014,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00316,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00601,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00388,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00274,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00167,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00841,Your account update is available through the official website.,https://www.example.com/account,0,Genuine
+MSG00993,Your delivery will arrive today.,https://www.example.com/account,0,Genuine
+MSG00647,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00819,Your monthly subscription renewal is confirmed.,https://www.example.com/billing,0,Genuine
+MSG00485,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00981,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00505,Your monthly electricity bill is ready for payment.,https://www.example.com/billing,0,Genuine
+MSG00832,Your bank account will be blocked today. Verify immediately.,http://verify-bank-account.example,1,Fraud
+MSG00244,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00567,Your monthly subscription renewal is confirmed.,https://www.example.com/account,0,Genuine
+MSG00876,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00563,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00687,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00190,Urgent! Your card will be blocked unless you verify now.,http://free-reward-login.example,1,Fraud
+MSG00783,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00700,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00476,Urgent! Your card will be blocked unless you verify now.,http://urgent-kyc-check.example,1,Fraud
+MSG00682,Claim your reward by entering your PIN and password.,http://verify-bank-account.example,1,Fraud
+MSG00511,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00059,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00475,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00561,Your account update is available through the official website.,https://www.example.com/order,0,Genuine
+MSG00857,Your payment was completed successfully.,https://www.example.com/appointment,0,Genuine
+MSG00748,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00253,Your appointment is confirmed for tomorrow.,https://www.example.com/appointment,0,Genuine
+MSG00022,You won a lottery. Click the link to receive your money.,http://verify-bank-account.example,1,Fraud
+MSG00314,Your account is suspended. Enter your OTP immediately.,http://verify-bank-account.example,1,Fraud
+MSG00460,Your account is suspended. Enter your OTP immediately.,http://free-reward-login.example,1,Fraud
+MSG00161,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine
+MSG00277,Your monthly electricity bill is ready for payment.,https://www.example.com/account,0,Genuine
+MSG00956,Your account has a problem. Transfer money to secure it.,http://urgent-kyc-check.example,1,Fraud
+MSG00192,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00386,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00806,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00414,Your KYC has expired. Submit your banking details now.,http://urgent-kyc-check.example,1,Fraud
+MSG00492,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00344,Your account has a problem. Transfer money to secure it.,http://free-reward-login.example,1,Fraud
+MSG00770,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00309,Your appointment is confirmed for tomorrow.,https://www.example.com/order,0,Genuine
+MSG00662,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00131,Your payment was completed successfully.,https://www.example.com/billing,0,Genuine
+MSG00664,You won a lottery. Click the link to receive your money.,http://free-reward-login.example,1,Fraud
+MSG00872,Your bank account will be blocked today. Verify immediately.,http://claim-prize.example,1,Fraud
+MSG00100,Your account has a problem. Transfer money to secure it.,http://verify-bank-account.example,1,Fraud
+MSG00373,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00088,Congratulations you won a prize. Pay a fee to claim it.,http://verify-bank-account.example,1,Fraud
+MSG00459,Your monthly electricity bill is ready for payment.,https://www.example.com/order,0,Genuine
+MSG00331,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00215,Your order has been shipped. Track it using the official app.,https://www.example.com/billing,0,Genuine
+MSG00467,Your bank statement is available in your official banking app.,https://www.example.com/account,0,Genuine
+MSG00122,Claim your reward by entering your PIN and password.,http://urgent-kyc-check.example,1,Fraud
+MSG00615,Your monthly subscription renewal is confirmed.,https://www.example.com/appointment,0,Genuine
+MSG00021,Your payment was completed successfully.,https://www.example.com/account,0,Genuine
+MSG00701,Your monthly electricity bill is ready for payment.,https://www.example.com/appointment,0,Genuine
+MSG00072,You won a lottery. Click the link to receive your money.,http://urgent-kyc-check.example,1,Fraud
+MSG00107,Your delivery will arrive today.,https://www.example.com/order,0,Genuine
+MSG00271,Your delivery will arrive today.,https://www.example.com/appointment,0,Genuine
+MSG00861,Your order has been shipped. Track it using the official app.,https://www.example.com/appointment,0,Genuine
+MSG00436,Your KYC has expired. Submit your banking details now.,http://claim-prize.example,1,Fraud
+MSG00103,Your bank statement is available in your official banking app.,https://www.example.com/appointment,0,Genuine

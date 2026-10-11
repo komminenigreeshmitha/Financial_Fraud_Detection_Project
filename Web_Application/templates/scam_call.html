@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scam Call Fraud Detection</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Scam Call Fraud Detection</h1>
+
+    <p>
+        Answer the following questions based on
+        what happened during the suspicious call.
+    </p>
+
+    <form action="/predict-scam-call" method="POST">
+
+        {% set questions = [
+            ("Asks_OTP_PIN", "Did the caller ask for OTP or PIN?"),
+            ("Asks_Money_Transfer", "Did the caller ask you to transfer money?"),
+            ("Threatens_Account", "Did the caller threaten to block your account?"),
+            ("Claims_Prize", "Did the caller claim you won a prize?"),
+            ("Impersonates_Bank", "Did the caller pretend to be from a bank?"),
+            ("Uses_Urgent_Language", "Did the caller pressure you to act immediately?")
+        ] %}
+
+        {% for field, question in questions %}
+            <label for="{{ field }}">{{ question }}</label>
+
+            <select name="{{ field }}" id="{{ field }}" required>
+                <option value="" disabled selected>
+                    Select Yes or No
+                </option>
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+            </select>
+        {% endfor %}
+
+        <button type="submit">
+            Check Scam Call Risk
+        </button>
+
+    </form>
+
+    <p><a href="/dashboard">Back to Dashboard</a></p>
+</div>
+
+</body>
+</html>
