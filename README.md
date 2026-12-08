@@ -90,7 +90,7 @@ The system uses custom datasets and trained prediction models to assess fraud ri
 
 5\. Run `python app.py`.
 
-6\. Open `http://127.0.0.1:5000` in a browser.
+6\. Open `http://127.0.0.1:5001` in a browser.
 
 
 
